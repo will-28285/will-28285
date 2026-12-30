@@ -16,6 +16,7 @@ En mi último trabajo desarrollé dashboards en Python que redujeron la elaborac
 | [Asistencia y Ruta](https://github.com/will-28285/control-asistencia-ruta) | Asistencia y cumplimiento de rutas de mercaderistas | Python, Streamlit |
 | [Informe de Ventas](https://github.com/will-28285/Informe-Ventas_powerbi) | Ventas inmobiliarias por ciudad, tipo y vendedor | Power BI, DAX |
 | [Reporte de RR. HH.](https://github.com/will-28285/reporte-rrhh-powerbi) | Planilla, horas y ausentismo | Power BI, DAX |
+| [Alimenta Perú](https://github.com/will-28285/alimenta-peru) | App móvil para comedores populares: inventario, alertas y reservas | Flutter, Firebase, Python |
 
 Todos usan datos de práctica o ficticios.
 
