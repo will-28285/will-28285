@@ -10,6 +10,7 @@ En mi último trabajo desarrollé dashboards en Python que redujeron la elaborac
 
 | Proyecto | Qué resuelve | Herramientas |
 |---|---|---|
+| [Ventas Retail](https://github.com/will-28285/ventas-retail-powerbi) | Ventas y cumplimiento de objetivos en tres tiendas | Power BI, Power Query, DAX |
 | [Ventas y quiebres en canal moderno](https://github.com/will-28285/ventas-quiebres-sql) | Disponibilidad, venta perdida y quiebres repetidos | SQL (SQLite) |
 | [Ventas de Tecnología](https://github.com/will-28285/ventas-tecnologia-powerbi) | Facturación, margen y mercados en 37 países | Power BI, DAX |
 | [Control de Tienda Perfecta](https://github.com/will-28285/control-tienda-perfecta) | Cobertura de visitas y ejecución en tienda | Python, Streamlit |
